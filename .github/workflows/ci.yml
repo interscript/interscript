@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby: ["3.3", "3.4"]
+        ruby: ["4.1"]
     env:
       BUNDLE_WITHOUT: "secryst"
       SKIP_JS: "1"
