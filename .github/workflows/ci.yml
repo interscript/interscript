@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby: ["3.3", "3.4"]
+        ruby: ["4.1"]
     env:
       BUNDLE_WITHOUT: "secryst"
       SKIP_JS: "1"
@@ -37,7 +37,8 @@ jobs:
         working-directory: ruby
         run: |
           pip install regex
-          bundle install --with=jsexec
+          bundle config set --local with jsexec
+          bundle install
       - name: RSpec
         working-directory: ruby
         run: bundle exec rspec

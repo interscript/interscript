@@ -16,7 +16,7 @@ jobs:
       - run: ruby bootstrap.rb
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.3'
+          ruby-version: '4.1'
           bundler-cache: true
           working-directory: ruby
       - run: bundle install --jobs 4 --retry 3
